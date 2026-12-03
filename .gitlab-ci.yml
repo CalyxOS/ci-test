@@ -29,13 +29,13 @@ pages:
     # - bundle exec rake update-releases
     # - bundle exec rake update-apps
     # - bundle exec rake generate-data-pages
-    - bundle exec jekyll build -d public --verbose --future --baseUrl "/$CI_PROJECT_NAME/$CI_COMMIT_REF_SLUG"
+    - bundle exec jekyll build -d public --verbose --future --baseUrl "/$CI_PROJECT_NAME/$PAGES_PREFIX"
   pages:
     path_prefix: "$PAGES_PREFIX"
     expire_in: 1 week
   environment:
     name: "Pages / $PAGES_PREFIX"
-    url: $CI_PAGES_URL
+    url: $CI_PAGES_URL/$CI_COMMIT_REF_SLUG
   artifacts:
     paths:
     - public
