@@ -23,8 +23,6 @@ pages:
   artifacts:
     paths:
     - public
-  only:
-    - main
 
 build:
   image: docker:29
@@ -33,6 +31,7 @@ build:
     - name: docker:29-dind
       alias: docker
   script:
+    - echo "$CI_REGISTRY_IMAGE"
     - echo "$CI_REGISTRY_PASSWORD" | docker login $CI_REGISTRY -u $CI_REGISTRY_USER --password-stdin
     - docker build -t "$CI_REGISTRY_IMAGE:$CI_COMMIT_REF_SLUG" -t "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHA" .
     - docker push "$CI_REGISTRY_IMAGE:$CI_COMMIT_REF_SLUG"
