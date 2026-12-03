@@ -1,4 +1,4 @@
-# CalyxOS website
+# CalyxOS CI testing website
 
 ## Directory layout
 
