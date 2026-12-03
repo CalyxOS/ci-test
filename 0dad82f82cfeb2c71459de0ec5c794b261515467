@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55e0bbe0_015f92a8",
+        "filename": ".gitlab-ci.yml",
+        "patchSetId": 5
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2026-12-03T20:33:55Z",
+      "side": 1,
+      "message": "Do we need --verbose?",
+      "revId": "0dad82f82cfeb2c71459de0ec5c794b261515467",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    }
+  ]
+}
